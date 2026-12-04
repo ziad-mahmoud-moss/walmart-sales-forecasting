@@ -1,0 +1,26 @@
+{
+  "task": "Elevvo ML Level 3 - Task 2",
+  "dataset_source": "https://www.kaggle.com/datasets/yasserh/walmart-dataset",
+  "dataset_sha256": "0846b6941217dd938ceba6ae04650ccbbd01f4877a5f88bfa4dbecda54806c8f",
+  "rows": 6435,
+  "stores": 45,
+  "forecast_protocol": "rolling one-week-ahead; previous realized sales available; fixed estimator in each holdout",
+  "selection_metric": "validation MAE_USD",
+  "selected_method": "RandomForest",
+  "validation_start": "2012-05-04",
+  "test_start": "2012-08-03",
+  "test_end": "2012-10-26",
+  "test_metrics": {
+    "MAE_USD": 35712.54446211853,
+    "RMSE_USD": 58314.482468056536,
+    "WAPE_pct": 3.4712239162187357,
+    "R2": 0.9877912650190356
+  },
+  "next_forecast_date": "2012-11-02",
+  "versions": {
+    "python": "3.11.0",
+    "pandas": "3.1.0",
+    "numpy": "2.4.6",
+    "scikit-learn": "1.8.0"
+  }
+}

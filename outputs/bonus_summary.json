@@ -1,0 +1,19 @@
+{
+  "rolling_averages": [
+    4,
+    13
+  ],
+  "seasonal_decomposition": "STL, robust=True, period=52",
+  "decomposition_observations": 117,
+  "decomposition_period": "original training history only",
+  "additional_model": "LightGBM",
+  "temporal_folds": 3,
+  "validation_weeks_per_fold": 13,
+  "cv_best_by_mean_MAE": "Seasonal52",
+  "original_test_used_in_bonus": false,
+  "original_selected_method_unchanged": "RandomForest",
+  "versions": {
+    "lightgbm": "4.7.0",
+    "statsmodels": "0.14.6"
+  }
+}
